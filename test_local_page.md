@@ -1,3 +1,5 @@
 练习在mac上写md
+
 啦啦啦
-[new pic](pic01)
+
+![new pic](test.jpg)
